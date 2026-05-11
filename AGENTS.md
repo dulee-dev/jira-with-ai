@@ -2,9 +2,7 @@
 
 ## Project Context
 
-- This repository is a TypeScript boilerplate project.
-- Prefer simple, maintainable setup choices that are useful for starting new TypeScript projects.
-- Keep project structure, tooling, and scripts easy to understand for future reuse.
+- This is for project managing jira ticket with ai
 
 ## Coding Style
 
